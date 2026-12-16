@@ -1,0 +1,123 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INDORA - A New Digital India</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4f7fc;
+ color:#17243b;
+}
+header{
+ background:#101c32;
+ color:white;
+ padding:22px;
+ text-align:center;
+}
+header h1{
+ margin:0;
+ font-size:32px;
+ letter-spacing:3px;
+}
+header p{color:#b9c9df}
+nav{
+ display:flex;
+ justify-content:center;
+ gap:22px;
+ padding:15px;
+ background:white;
+}
+nav a{
+ color:#17243b;
+ text-decoration:none;
+ font-weight:bold;
+}
+.hero{
+ text-align:center;
+ padding:65px 20px;
+ background:linear-gradient(135deg,#142d50,#2673a6);
+ color:white;
+}
+.hero h2{font-size:32px}
+.hero p{line-height:1.6}
+.search{
+ margin:22px auto;
+ max-width:450px;
+ display:flex;
+ gap:8px;
+}
+.search input{
+ flex:1;
+ min-width:0;
+ padding:14px;
+ border:0;
+ border-radius:8px;
+}
+button{
+ background:#ff9933;
+ color:#17243b;
+ border:0;
+ padding:13px 20px;
+ border-radius:8px;
+ font-weight:bold;
+}
+.card{
+ background:white;
+ margin:20px;
+ padding:25px;
+ border-radius:14px;
+ text-align:center;
+ box-shadow:0 3px 12px #0001;
+}
+footer{
+ background:#101c32;
+ color:white;
+ padding:22px;
+ text-align:center;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>INDORA</h1>
+<p>A New Digital India</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#login">Login</a>
+</nav>
+<section class="hero">
+<h2>Welcome to INDORA</h2>
+<p>One platform. New possibilities.<br>Discover a new digital experience.</p>
+<div class="search">
+<input type="search" placeholder="Search INDORA...">
+<button onclick="alert('Search coming soon!')">Search</button>
+</div>
+<button onclick="alert('Login feature coming soon!')">Get Started</button>
+</section>
+<section class="card" id="about">
+<h2>About INDORA</h2>
+<p>INDORA is a new digital platform built for India.</p>
+</section>
+<section class="card" id="services">
+<h2>Our Services</h2>
+<p>Explore. Connect. Discover.</p>
+</section>
+<section class="card" id="login">
+<h2>Join INDORA</h2>
+<p>Your digital journey starts here.</p>
+<button onclick="alert('Signup coming soon!')">Sign Up</button>
+</section>
+<footer>
+<p>© 2026 INDORA. All rights reserved.</p>
+</footer>
+</body>
+</html>
